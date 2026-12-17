@@ -1,0 +1,1 @@
+numcodecs==0.15.2 --hash=sha256:6addf2f278d7a22253b1f7b485c3f144bda395adbd6842a0e01ae0a32356daaa

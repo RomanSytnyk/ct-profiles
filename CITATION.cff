@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use CT Profiles, please cite this software and credit the scans you used separately."
+title: "CT Profiles"
+type: software
+authors:
+  - family-names: "Sytnyk"
+    given-names: "Roman"
+version: "2.1.0"
+license: MIT
+repository-code: "https://github.com/RomanSytnyk/ct-profiles"
+abstract: >-
+  CT Profiles extracts depth profiles from local CT scans along a papyrus
+  surface. It records missing samples, estimates how many profiles would
+  become complete when selected blocks arrive and updates affected tiles.
+keywords:
+  - Herculaneum
+  - computed tomography
+  - Zarr
+  - virtual unwrapping

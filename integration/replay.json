@@ -1,0 +1,130 @@
+[
+  {
+    "status": "PASS",
+    "segment": "w00",
+    "engine": "python",
+    "yx": [
+      1872,
+      2736
+    ],
+    "withheld_zyx": [
+      113,
+      29,
+      30
+    ],
+    "source_chunks": 91,
+    "before": 119604,
+    "after": 146627,
+    "predicted": 27023,
+    "recovered": 27023,
+    "still_incomplete": 829,
+    "matches_full_rebuild": true,
+    "model_checked": false
+  },
+  {
+    "status": "PASS",
+    "segment": "w00",
+    "engine": "native",
+    "yx": [
+      1872,
+      2736
+    ],
+    "withheld_zyx": [
+      113,
+      29,
+      30
+    ],
+    "source_chunks": 91,
+    "before": 119604,
+    "after": 146627,
+    "predicted": 27023,
+    "recovered": 27023,
+    "still_incomplete": 829,
+    "matches_full_rebuild": true,
+    "model_checked": true,
+    "reader_before": {
+      "policy": "depth",
+      "reference": "normalize_robust + explicit mask",
+      "complete": 119604,
+      "abstained": 27852,
+      "observed": 2087350,
+      "partial": 6251,
+      "max_feature_error": 0.0,
+      "max_probability_error": 0.0
+    },
+    "reader_after": {
+      "policy": "depth",
+      "reference": "normalize_robust + explicit mask",
+      "complete": 146627,
+      "abstained": 829,
+      "observed": 2498011,
+      "partial": 599,
+      "max_feature_error": 0.0,
+      "max_probability_error": 0.0
+    }
+  },
+  {
+    "status": "PASS",
+    "segment": "w060",
+    "engine": "python",
+    "yx": [
+      1424,
+      3424
+    ],
+    "withheld_zyx": [
+      92,
+      24,
+      34
+    ],
+    "source_chunks": 85,
+    "before": 128435,
+    "after": 147456,
+    "predicted": 19021,
+    "recovered": 19021,
+    "still_incomplete": 0,
+    "matches_full_rebuild": true,
+    "model_checked": false
+  },
+  {
+    "status": "PASS",
+    "segment": "w060",
+    "engine": "native",
+    "yx": [
+      1424,
+      3424
+    ],
+    "withheld_zyx": [
+      92,
+      24,
+      34
+    ],
+    "source_chunks": 85,
+    "before": 128435,
+    "after": 147456,
+    "predicted": 19021,
+    "recovered": 19021,
+    "still_incomplete": 0,
+    "matches_full_rebuild": true,
+    "model_checked": true,
+    "reader_before": {
+      "policy": "depth",
+      "reference": "normalize_robust + explicit mask",
+      "complete": 128435,
+      "abstained": 19021,
+      "observed": 2209168,
+      "partial": 3326,
+      "max_feature_error": 0.0,
+      "max_probability_error": 0.0
+    },
+    "reader_after": {
+      "policy": "depth",
+      "reference": "OmeZarrBlockDataset",
+      "complete": 147456,
+      "abstained": 0,
+      "observed": 2506752,
+      "partial": 0,
+      "max_feature_error": 0.0,
+      "max_probability_error": 0.0
+    }
+  }
+]

@@ -1,0 +1,110 @@
+CT Profiles · local Linux validation · 2026-12-17
+
+Debian 12 ARM64 (virtualized)
+Linux 7.0.14-linuxkit aarch64
+PASS shared library, geometry, interpolation, stored zero, gaps, pair, restoration
+No broken requirements found.
+Linux aarch64 3.11.18 (main, Nov 24 2026, 05:11:07) [GCC 12.2.0]
+test_float64_sentinel_before_cast (test_native.Native.test_float64_sentinel_before_cast) ... ok
+test_fraction_below_ulp_near_origin (test_native.Native.test_fraction_below_ulp_near_origin) ... ok
+test_fragmented_and_mixed (test_native.Native.test_fragmented_and_mixed) ... ok
+test_ledger_by_actual_reloading (test_native.Native.test_ledger_by_actual_reloading) ... ok
+test_many_edges (test_native.Native.test_many_edges) ... ok
+test_planar_mesh_and_holes (test_native.Native.test_planar_mesh_and_holes) ... ok
+test_real_zero_exact_centres_and_17_levels (test_native.Native.test_real_zero_exact_centres_and_17_levels) ... ok
+test_reject_bad_inputs (test_native.Native.test_reject_bad_inputs) ... ok
+test_single_block_and_repeated_depth (test_native.Native.test_single_block_and_repeated_depth) ... ok
+test_small_positive_weight (test_native.Native.test_small_positive_weight) ... ok
+test_tifxyz (test_native.Native.test_tifxyz) ... ok
+test_allowed_subset (test_plan.Planner.test_allowed_subset) ... ok
+test_no_candidates_and_bad_input (test_plan.Planner.test_no_candidates_and_bad_input) ... ok
+test_empty_flat_and_bad_model (test_profiles.TestFeatures.test_empty_flat_and_bad_model) ... ok
+test_mask_and_normalization (test_profiles.TestFeatures.test_mask_and_normalization) ... ok
+test_fraction_below_ulp_near_origin (test_profiles.TestProfiles.test_fraction_below_ulp_near_origin) ... ok
+test_fragmented_and_mixed (test_profiles.TestProfiles.test_fragmented_and_mixed) ... ok
+test_ledger_by_actual_reloading (test_profiles.TestProfiles.test_ledger_by_actual_reloading) ... ok
+test_planar_mesh_and_holes (test_profiles.TestProfiles.test_planar_mesh_and_holes) ... ok
+test_real_zero_exact_centres_and_17_levels (test_profiles.TestProfiles.test_real_zero_exact_centres_and_17_levels) ... ok
+test_reject_bad_inputs (test_profiles.TestProfiles.test_reject_bad_inputs) ... ok
+test_small_positive_weight (test_profiles.TestProfiles.test_small_positive_weight) ... ok
+test_exact_matching_with_joint_counts (test_refresh.Recovery.test_exact_matching_with_joint_counts) ... ok
+test_geometry_and_optional_mask (test_refresh.Recovery.test_geometry_and_optional_mask) ... ok
+test_refresh_materializes_new_output (test_refresh.Recovery.test_refresh_materializes_new_output) ... ok
+test_settings_and_tamper (test_refresh.Recovery.test_settings_and_tamper) ... ok
+test_fill_value_vs_missing_object (test_storage.TestStorage.test_fill_value_vs_missing_object) ... ok
+test_tiny_fraction_mixed_reasons (test_storage.TestStorage.test_tiny_fraction_mixed_reasons) ... ok
+Ran 28 tests in 0.292s
+OK
+test_native (test_demo.TestExample.test_native) ... ok
+scipy 1.17.1
+tifffile 2024.9.20
+imagecodecs 2026.3.6
+zarr 2.18.7
+numcodecs 0.15.2
+PASS  mirror 63 -> 119   inventory 87 -> 143   sparse 170   pair +56
+PASS  refresh 2 reused, 4 recomputed   values and masks match fresh extraction
+PASS  mirror 63 -> 119   inventory 87 -> 143   sparse 170   pair +56
+PASS  refresh 2 reused, 4 recomputed   values and masks match fresh extraction
+Ran 2 tests in 10.331s
+OK
+PASS native build, unit tests, CLI demo, benchmark tables and entry points
+
+Debian 12 x86-64 (emulated)
+Linux 7.0.14-linuxkit x86_64
+PASS shared library, geometry, interpolation, stored zero, gaps, pair, restoration
+No broken requirements found.
+Linux x86_64 3.11.18 (main, Dec  4 2026, 22:35:41) [GCC 12.2.0]
+test_float64_sentinel_before_cast (test_native.Native.test_float64_sentinel_before_cast) ... ok
+test_fraction_below_ulp_near_origin (test_native.Native.test_fraction_below_ulp_near_origin) ... ok
+test_fragmented_and_mixed (test_native.Native.test_fragmented_and_mixed) ... ok
+test_ledger_by_actual_reloading (test_native.Native.test_ledger_by_actual_reloading) ... ok
+test_many_edges (test_native.Native.test_many_edges) ... ok
+test_planar_mesh_and_holes (test_native.Native.test_planar_mesh_and_holes) ... ok
+test_real_zero_exact_centres_and_17_levels (test_native.Native.test_real_zero_exact_centres_and_17_levels) ... ok
+test_reject_bad_inputs (test_native.Native.test_reject_bad_inputs) ... ok
+test_single_block_and_repeated_depth (test_native.Native.test_single_block_and_repeated_depth) ... ok
+test_small_positive_weight (test_native.Native.test_small_positive_weight) ... ok
+test_tifxyz (test_native.Native.test_tifxyz) ... ok
+test_allowed_subset (test_plan.Planner.test_allowed_subset) ... ok
+test_no_candidates_and_bad_input (test_plan.Planner.test_no_candidates_and_bad_input) ... ok
+test_empty_flat_and_bad_model (test_profiles.TestFeatures.test_empty_flat_and_bad_model) ... ok
+test_mask_and_normalization (test_profiles.TestFeatures.test_mask_and_normalization) ... ok
+test_fraction_below_ulp_near_origin (test_profiles.TestProfiles.test_fraction_below_ulp_near_origin) ... ok
+test_fragmented_and_mixed (test_profiles.TestProfiles.test_fragmented_and_mixed) ... ok
+test_ledger_by_actual_reloading (test_profiles.TestProfiles.test_ledger_by_actual_reloading) ... ok
+test_planar_mesh_and_holes (test_profiles.TestProfiles.test_planar_mesh_and_holes) ... ok
+test_real_zero_exact_centres_and_17_levels (test_profiles.TestProfiles.test_real_zero_exact_centres_and_17_levels) ... ok
+test_reject_bad_inputs (test_profiles.TestProfiles.test_reject_bad_inputs) ... ok
+test_small_positive_weight (test_profiles.TestProfiles.test_small_positive_weight) ... ok
+test_exact_matching_with_joint_counts (test_refresh.Recovery.test_exact_matching_with_joint_counts) ... ok
+test_geometry_and_optional_mask (test_refresh.Recovery.test_geometry_and_optional_mask) ... ok
+test_refresh_materializes_new_output (test_refresh.Recovery.test_refresh_materializes_new_output) ... ok
+test_settings_and_tamper (test_refresh.Recovery.test_settings_and_tamper) ... ok
+test_fill_value_vs_missing_object (test_storage.TestStorage.test_fill_value_vs_missing_object) ... ok
+test_tiny_fraction_mixed_reasons (test_storage.TestStorage.test_tiny_fraction_mixed_reasons) ... ok
+Ran 28 tests in 0.668s
+OK
+test_native (test_demo.TestExample.test_native) ... ok
+test_round_trip (test_demo.TestExample.test_round_trip) ... ok
+Ran 2 tests in 32.828s
+OK
+numpy 2.4.6
+scipy 1.17.1
+tifffile 2024.9.20
+imagecodecs 2026.3.6
+zarr 2.18.7
+numcodecs 0.15.2
+PASS  mirror 63 -> 119   inventory 87 -> 143   sparse 170   pair +56
+PASS  refresh 2 reused, 4 recomputed   values and masks match fresh extraction
+PASS  mirror 63 -> 119   inventory 87 -> 143   sparse 170   pair +56
+PASS  refresh 2 reused, 4 recomputed   values and masks match fresh extraction
+PASS native build, unit tests, CLI demo, benchmark tables and entry points
+
+Source SHA-256 for tool/sampler.cpp
+816e2ba7117d7bd7cb6d0caad45330976d0e143dcff6b7b4187d99f3e5335315
+
+Python base image digests from Docker Hub
+docker.io/library/python@sha256:ef56ae98435cc40d8a27020b0b32a9941515acd5840f0fba34858bb34dd362d1
+docker.io/library/python@sha256:44a0a52367a650db49c0a09d2ecf3abf3940061538a3ec6ae456ba251bd3b149
+
+Selected test output. Python and the compiler were combined in an isolated Debian environment on ARM64. The x86-64 test used the official Python Bookworm image and an isolated virtual environment. Both used the same locked core versions. Wall times are diagnostic only.

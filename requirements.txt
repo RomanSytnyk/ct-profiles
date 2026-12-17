@@ -1,0 +1,9 @@
+# Local extraction and synthetic tests. Python 3.11.
+numpy==2.4.6
+scipy==1.17.1
+tifffile==2024.9.20
+imagecodecs==2026.3.6
+zarr==2.18.7
+numcodecs==0.15.2
+# Optional model scoring uses a separately supplied approved Villa environment.
+# Tested with PyTorch 2.15.0 on CPU.

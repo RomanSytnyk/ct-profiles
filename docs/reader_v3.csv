@@ -1,0 +1,8 @@
+field,stage,policy,reference,complete,abstained,observed,partial,max_feature_error,max_probability_error
+synthetic,before,depth,normalize_robust + explicit mask,131072,16384,2375680,16384,0.0,0.0
+synthetic,before,ray,normalize_robust + explicit mask,131072,16384,2375680,16384,0.0,0.0
+synthetic,after,depth,OmeZarrBlockDataset,147456,0,2506752,0,0.0,0.0
+w00,before,depth,normalize_robust + explicit mask,119604,27852,2087350,6251,0.0,0.0
+w00,after,depth,normalize_robust + explicit mask,146627,829,2498011,599,0.0,0.0
+w060,before,depth,normalize_robust + explicit mask,128435,19021,2209168,3326,0.0,0.0
+w060,after,depth,OmeZarrBlockDataset,147456,0,2506752,0,0.0,0.0

@@ -1,0 +1,35 @@
+# Local build products
+__pycache__/
+*.py[cod]
+*.dylib
+*.so
+*.o
+*.a
+tool/native_build.json
+/build/
+/local-adapter/
+/.venv*/
+.DS_Store
+.env
+.env.*
+# Data and model inputs must stay local
+*.zarr/
+*.tifxyz/
+*.npy
+*.npz
+*.tif
+*.tiff
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.bin
+*.log
+*.zip
+*.tar*
+/example/
+/data/
+/results/
+*.pem
+*.key
+.ipynb_checkpoints/

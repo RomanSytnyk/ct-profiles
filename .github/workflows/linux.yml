@@ -1,0 +1,39 @@
+name: Linux compatibility
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Python 3.11 on ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, ubuntu-24.04-arm]
+    env:
+      PIP_DISABLE_PIP_VERSION_CHECK: "1"
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Read repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Select Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.11"
+      - name: Check C++ entry points
+        run: sh tests/check_linux.sh
+      - name: Install locked dependencies and test locally
+        shell: bash
+        run: |
+          python -m venv "$RUNNER_TEMP/ct-env"
+          source "$RUNNER_TEMP/ct-env/bin/activate"
+          sh ci/dependencies.sh
+          sh ci/smoke.sh
