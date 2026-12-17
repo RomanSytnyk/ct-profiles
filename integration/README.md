@@ -1,5 +1,7 @@
 # Run Villa Reader V3 on a CT Profiles window
 
+This adapter targets Villa 47a9c37. For flat inference with the optional mask in the Villa fork, use the [depth mask exporter](flat/README.md).
+
 Villa’s `OmeZarrPatchReader` can read array `0` in the local Zarr v2 output as 17 float32 layers in depth, Y, X order. If a profile is incomplete, the standard dataset includes placeholder zeros in normalization. The adapter below reads the availability mask as well.
 
 [CPU check](check_reader.py) · [Scoring adapter](../tool/score.py) · [Feature normalization](../tool/features.py) · [Data credit](../docs/DATA_EN.md)

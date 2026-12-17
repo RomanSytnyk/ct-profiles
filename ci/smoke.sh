@@ -22,4 +22,6 @@ python -I -B docs/verify.py >/dev/null
 python -I -B benchmark/compare.py --help >/dev/null
 python -I -B tool/plan.py --help >/dev/null
 python -I -B integration/check_reader.py --help >/dev/null
-echo 'PASS native build, unit tests, CLI demo, benchmark tables and entry points'
+python -I -B integration/flat/test_export_validity.py -v
+python -I -B integration/flat/check_example.py .
+echo 'PASS native build, unit tests, CLI demo, benchmark tables and mask export'

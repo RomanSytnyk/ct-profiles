@@ -12,6 +12,8 @@ I tested CT Profiles locally on 17 December 2026 using CPU only. The Linux tests
 
 The Linux tests cover the standalone program. The x86-64 run used emulation, so its speed does not represent native hardware. I tested Villa integration on macOS only. Windows, CUDA and MPS remain untested. The [manual GitHub Actions workflow](../.github/workflows/linux.yml) defines two Linux jobs. The results above come from local runs.
 
+The [three-scroll comparison](../integration/flat/REPLAY.md) uses a separate CPU environment for a newer Villa revision with a local patch. It tests full flat inference on macOS, including overlap and TIFF export. We have no Linux results for that patch.
+
 ## Run on Linux
 
 Use a clean CPython 3.11 environment on glibc Linux with a C++17 compiler. I recommend glibc 2.28 or newer for the binary packages. ARM64 also needs Python development headers. On Debian the usual prerequisites are build-essential, python3.11-dev and python3.11-venv, depending on how you installed Python.

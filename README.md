@@ -2,11 +2,21 @@
 
 CT Profiles helps you choose which missing CT blocks to fetch for ink detection. Give it a papyrus surface and a local copy of a scan. It extracts a depth profile at each surface pixel and predicts how many profiles would become complete if you retrieved one block or a pair.
 
-[Try the demo](demo/README.md) · [Use your own scan](docs/USAGE.md) · [Replay two scrolls](integration/REPLAY.md) · [Check the benchmarks](docs/MEASUREMENTS_EN.md)
+[Try the demo](demo/README.md) · [Use your own scan](docs/USAGE.md) · [Test the Villa depth mask](integration/flat/REPLAY.md) · [Check the benchmarks](docs/MEASUREMENTS_EN.md)
+
+## Does a missing depth affect the rest of the patch?
+
+I withheld one CT block on each of PHerc0841, PHerc1447 and PHerc0800. I used zero for missing voxels before interpolation in one run and set unsupported samples to zero after interpolation in the other. The measured samples were identical.
+
+With Villa's 2D mask, 517,096 of 720,976 complete pixels changed by at least one gray level in the output TIFF. Most changes were small. The mean absolute difference in predicted ink probability was 0.00697. With the optional depth mask, every score stayed the same across the two runs. Ink ranking improved on one labeled field and declined on the other.
+
+![Effect of partial interpolation on Reader V3 in three scrolls](integration/flat/coverage.png)
+
+Use the [mask exporter](integration/flat/README.md) with the [Villa fork at ad6b34d](https://github.com/RomanSytnyk/villa/commit/ad6b34d366ffcba0d0a6d2cd170a768ee1341807). The [three-scroll comparison](integration/flat/REPLAY.md) gives the commands and results. The demo below runs without Villa.
 
 ## What changes when a block arrives?
 
-I withheld one 128³ block from a local copy of PHerc0841. CT Profiles predicted that restoring it would give 27,023 more pixels all 17 depths needed for scoring. I put the block back and ran Villa Reader V3 through the [masking adapter](integration/README.md). The count matched. On PHerc1447 the prediction and the observed gain were both 19,021.
+I withheld one 128³ block from a local copy of PHerc0841. In the [earlier two-scroll test](integration/REPLAY.md), CT Profiles predicted that restoring it would give 27,023 more pixels all 17 depths needed for scoring. I put the block back and ran Villa Reader V3 through the [masking adapter](integration/README.md). The count matched. On PHerc1447 the prediction and the observed gain were both 19,021.
 
 ![Reader V3 scored 27,023 more surface pixels on PHerc0841 and 19,021 more on PHerc1447 after one CT block returned to each local copy.](docs/availability.png)
 
