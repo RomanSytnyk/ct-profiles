@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: "Sytnyk"
     given-names: "Roman"
-version: "2.1.0"
+version: "2.2.0"
 license: MIT
 repository-code: "https://github.com/RomanSytnyk/ct-profiles"
 abstract: >-

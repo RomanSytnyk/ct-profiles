@@ -1,0 +1,7 @@
+# Secondary label check
+
+Use the existing annotations for PHerc0841 w00 and PHerc1447 w058 or w060 where a CT Profiles window and the native surface share their grid. Restrict the comparison to fields chosen before inference. Use identical public Reader v3 weights, depth order, tile grid and floating point output for all modes. Hold back the chosen input block in the same way for both modes. Keep the intact reference run as a separate comparator. The earlier label sets have already been used for several analyses. These are descriptive checks.
+
+Take every previously registered annotation inside the window whose four neighbours in the native surface plane have all 17 depths in every compared input. Evaluate each score at the original subpixel location by bilinear interpolation. Keep the same points across methods. Report the two class counts and point ROC AUC with half credit for ties. Report the Brier score as a descriptive error in this sample only. The original points were drawn by class, so their frequencies do not represent the scroll. Omit AUC for single-class samples. Show each window separately and avoid adding counts from overlapping windows.
+
+A consistent improvement in agreement with labels would require a higher point AUC for the validity-aware path than for ordinary zero fill on both scrolls. Ties, mixed results or too few classes do not support that claim. Brier scores and similarity to intact input measure separate outcomes. No threshold tuning, significance test, optical transcription or claim of improved legibility.

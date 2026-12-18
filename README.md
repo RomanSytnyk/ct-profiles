@@ -80,4 +80,4 @@ In a [separate comparison with vc_reader](benchmark/README.md), both samplers us
 
 [MIT](LICENSE) © 2026 Roman Sytnyk. To cite the software, see [CITATION.cff](CITATION.cff).
 
-Obtain scans, surfaces and weights from their providers. The software license applies to the original CT Profiles code. The [scan records](docs/DATA_EN.md), [dataset citation](SCANS.bib) and [third-party notices](THIRD_PARTY_NOTICES.md) cover the material used for testing. The repository contains no CT volumes, surface meshes, labels, model weights or third-party binaries.
+Obtain scans, surfaces and weights from their providers. The software license applies to the original CT Profiles code. The [scan records](docs/DATA_EN.md), [dataset citation](SCANS.bib) and [third-party notices](THIRD_PARTY_NOTICES.md) cover the material used for testing. The repository contains no CT volumes, surface meshes, label images, model weights or third-party binaries. The 354 label positions in [integration/flat/labels](integration/flat/labels/README.md) are shared under CC BY-NC 4.0.
